@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>English Exam</title>
+<style>
+  @page { size: A4; margin: 11mm 14mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "DejaVu Sans", "Liberation Sans", sans-serif; font-size: 12pt; color: #111; margin: 0; line-height: 1.38; }
+  .header { border: 2px solid #111; border-radius: 6px; padding: 6px 14px; margin-bottom: 10px; }
+  .header h1 { text-align: center; font-size: 19pt; margin: 0 0 8px; letter-spacing: 1px; }
+  .fields { display: flex; justify-content: space-between; gap: 18px; font-size: 12pt; }
+  .fields span { flex: 1; white-space: nowrap; }
+  .q { margin-bottom: 12px; page-break-inside: avoid; }
+  .q h2 { font-size: 14pt; margin: 0 0 6px; background: #eee; border-left: 5px solid #111; padding: 4px 10px; }
+  .q h2 .marks { float: right; font-weight: normal; font-size: 11pt; }
+  .instr { font-weight: bold; margin: 2px 0 8px; }
+  .passage { border: 1.5px dashed #555; border-radius: 6px; padding: 10px 14px; margin-bottom: 10px; text-align: justify; }
+  .passage h3 { text-align: center; margin: 0 0 4px; font-size: 14pt; }
+  ol { margin: 0; padding-left: 26px; }
+  ol li { margin: 3px 0; }
+  .box { display: inline-block; width: 28px; height: 23px; border: 2px solid #111; border-radius: 3px; vertical-align: middle; margin-right: 10px; }
+  .tf li { display: flex; align-items: center; list-style: none; margin: 4px 0; }
+  .tf { padding-left: 0; }
+  .tf .n { width: 24px; }
+  .match { display: flex; gap: 40px; }
+  .match .colA { flex: 1.5; } .match .colB { flex: 1; }
+  .match .head { font-weight: bold; text-align: center; border-bottom: 1.5px solid #111; margin-bottom: 6px; }
+  .match .row { display: flex; align-items: center; height: 28px; }
+  .match .n { width: 24px; }
+  .wordbox { border: 2px solid #111; border-radius: 6px; padding: 6px 10px; text-align: center; font-weight: bold; word-spacing: 14px; margin-bottom: 8px; }
+  .blank { display: inline-block; min-width: 140px; border-bottom: 1.5px dotted #111; }
+  .pics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px 24px; }
+  .pic { text-align: center; }
+  .pic .frame { border: 2px solid #111; border-radius: 8px; height: 110px; display: flex; align-items: center; justify-content: center; margin-bottom: 6px; }
+  .pic img { height: 86px; }
+  .pic .word { font-size: 15pt; letter-spacing: 4px; }
+  .sentence { font-size: 15pt; font-weight: bold; text-align: center; margin: 6px 0 10px; }
+  .guide { position: relative; height: 64px; margin: 6px 0 4px; }
+  .guide div { position: absolute; left: 0; right: 0; border-top: 1px solid #888; }
+  .guide .l1 { top: 0; } .guide .l2 { top: 21px; border-top: 1px dashed #aaa; }
+  .guide .l3 { top: 42px; border-top: 1.5px solid #c33; } .guide .l4 { top: 63px; }
+  .footer { text-align: center; font-weight: bold; margin-top: 10px; }
+  .credit { font-size: 7.5pt; color: #777; text-align: center; margin-top: 4px; }
+  .pb { page-break-before: always; }
+  .pb ol li { margin: 12px 0; }
+  .blank { min-width: 170px; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>English Language Exam</h1>
+  <div class="fields">
+    <span>Name: ______________________</span>
+    <span>Class: __________</span>
+    <span>Date: ____ / ____ / ______</span>
+  </div>
+</div>
+
+<!-- Q1 -->
+<div class="q">
+  <h2>Q1. Reading Comprehension <span class="marks">(___ marks)</span></h2>
+  <p class="instr">Read the passage carefully, then put (✓) for the TRUE sentence and (✗) for the FALSE sentence in the box.</p>
+  <div class="passage">
+    <h3>Butterflies and Ants</h3>
+    Butterflies are insects. They have four wings. A butterfly starts its life as an egg.
+    After that, it changes into a caterpillar. Butterflies eat nectar from flowers.
+    Ants live together in a big house called a colony. Some ants are dangerous.
+    An ant can lift 20 times its own body weight.
+  </div>
+  <ul class="tf">
+    <li><span class="box"></span><span class="n">1.</span> Butterflies are insects.</li>
+    <li><span class="box"></span><span class="n">2.</span> Butterflies have two wings.</li>
+    <li><span class="box"></span><span class="n">3.</span> Butterflies eat nectar from flowers.</li>
+    <li><span class="box"></span><span class="n">4.</span> Ants live in a big house called a colony.</li>
+    <li><span class="box"></span><span class="n">5.</span> All ants are dangerous.</li>
+    <li><span class="box"></span><span class="n">6.</span> An ant can lift 10 times its own body weight.</li>
+  </ul>
+</div>
+
+<!-- Q2 A -->
+<div class="q">
+  <h2>Q2. A) Grammar <span class="marks">(___ marks)</span></h2>
+  <p class="instr">Choose the correct word between brackets and circle it.</p>
+  <ol>
+    <li>( Do / Does ) she cook on Sunday?</li>
+    <li>Mr. Hadi ( open / opens ) the zoo at 7:30.</li>
+    <li>( What / When ) time is it?</li>
+    <li>I wake up ( at / in ) 7:00.</li>
+    <li>( I / We ) am from Iraq.</li>
+    <li>He ( has / have ) lunch at one o'clock.</li>
+  </ol>
+</div>
+
+<!-- Q2 B -->
+<div class="q">
+  <h2>Q2. B) Matching <span class="marks">(___ marks)</span></h2>
+  <p class="instr">Match column (A) with column (B). Write the correct letter from (B) in the box.</p>
+  <div class="match">
+    <div class="colA">
+      <div class="head">A</div>
+      <div class="row"><span class="n">1.</span> The shark is ........ <span class="box" style="margin-left:14px"></span></div>
+      <div class="row"><span class="n">2.</span> The snake is ........ <span class="box" style="margin-left:14px"></span></div>
+      <div class="row"><span class="n">3.</span> The panda is ........ <span class="box" style="margin-left:14px"></span></div>
+      <div class="row"><span class="n">4.</span> The horse is ........ <span class="box" style="margin-left:14px"></span></div>
+      <div class="row"><span class="n">5.</span> The monkey is ........ <span class="box" style="margin-left:14px"></span></div>
+    </div>
+    <div class="colB">
+      <div class="head">B</div>
+      <div class="row">a. lazy</div>
+      <div class="row">b. fast</div>
+      <div class="row">c. dangerous</div>
+      <div class="row">d. intelligent</div>
+      <div class="row">e. large</div>
+    </div>
+  </div>
+</div>
+
+<!-- Q3 -->
+<div class="q pb">
+  <h2>Q3. Vocabulary <span class="marks">(___ marks)</span></h2>
+  <p class="instr">Complete the sentences with the correct word from the box.</p>
+  <div class="wordbox">colony &nbsp;&nbsp; wings &nbsp;&nbsp; adult &nbsp;&nbsp; food &nbsp;&nbsp; disease</div>
+  <ol>
+    <li>Something you eat. &rarr; <span class="blank"></span></li>
+    <li>When you grow up and are not a child. &rarr; <span class="blank"></span></li>
+    <li>A house for many ants. &rarr; <span class="blank"></span></li>
+    <li>It makes you feel bad. &rarr; <span class="blank"></span></li>
+    <li>You need these to fly. &rarr; <span class="blank"></span></li>
+  </ol>
+</div>
+
+<!-- Q4 -->
+<div class="q">
+  <h2>Q4. Look and Write <span class="marks">(___ marks)</span></h2>
+  <p class="instr">Look at the pictures and complete the words.</p>
+  <div class="pics">
+    <div class="pic"><div class="frame"><img src="images/hen.svg" alt="hen"></div><div class="word">1. h _ _</div></div>
+    <div class="pic"><div class="frame"><img src="images/frog.svg" alt="frog"></div><div class="word">2. f _ _ _</div></div>
+    <div class="pic"><div class="frame"><img src="images/donkey.svg" alt="donkey"></div><div class="word">3. d _ _ _ _ _</div></div>
+    <div class="pic"><div class="frame"><img src="images/parrot.svg" alt="parrot"></div><div class="word">4. p _ _ _ _ _</div></div>
+    <div class="pic"><div class="frame"><img src="images/dove.svg" alt="dove"></div><div class="word">5. d _ _ _</div></div>
+    <div class="pic"><div class="frame"><img src="images/bee.svg" alt="bee"></div><div class="word">6. b _ _</div></div>
+  </div>
+</div>
+
+<!-- Q5 -->
+<div class="q">
+  <h2>Q5. Handwriting <span class="marks">(___ marks)</span></h2>
+  <p class="instr">Rewrite the following sentence once, clearly and neatly.</p>
+  <p class="sentence">Does she cook on Sunday?</p>
+  <div class="guide"><div class="l1"></div><div class="l2"></div><div class="l3"></div><div class="l4"></div></div>
+</div>
+
+<p class="footer">Good Luck!</p>
+<p class="credit">Illustrations: Twemoji by Twitter, Inc. and contributors, licensed CC-BY 4.0.</p>
+
+</body>
+</html>
